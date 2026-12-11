@@ -1,2 +1,2 @@
 from bisect import*;from glob import*
-n=glob('/i*/*')[0];print(*[len(t)for s in[*open(n)][2::2]if(t:=[],exec('for x in map(int,s.split()):i=bisect_left(t,x);t[i:i+1]=x,'))],sep='\n',file=open('/out'+n[3:-2]+'out','w'))
+n=glob('/i*/*')[0];open('/out'+n[3:-2]+'out','w').write('\n'.join(str(len(t))for s in[*open(n)][2::2]if(t:=[],exec('for x in map(int,s.split()):i=bisect_left(t,x);t[i:i+1]=x,'))))
